@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2021"
 description = "Terazi Büyücüsü: dokunmatik tahtalar için iki kişilik denklem dengesi oyunu"
 license = "MIT OR Apache-2.0"
+repository = "https://github.com/ortancasamuray/terazibuyucu"
 
 [[bin]]
 name = "terazibuyucu"
